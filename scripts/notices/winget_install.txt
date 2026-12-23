@@ -1,0 +1,3 @@
+
+[提示] 未检测到可用的 Python 3.10 ~ 3.12 环境。
+正在尝试通过 Windows winget 自动安装 Python 3.12...

@@ -1,0 +1,42 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Isolated virtual environments (must be created locally per machine)
+.venv/
+.venv-main/
+.venv-tts/
+venv/
+env/
+
+# Runtime user data, encrypted keys, cached audio, scripts & logs
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db.bak
+*.log
+.env
+.env.*
+
+# Local AI model weights (download via official open-source hubs)
+models/
+模型/
+
+# Dev benchmark & calibration outputs
+scripts/*_report.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.lnk

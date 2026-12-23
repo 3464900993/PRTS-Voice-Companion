@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "description": "EnvManager multi-mirror component manifest specification (Spec §10.2 & §10.4). Zero self-hosted paid OSS; weights via ModelScope/HF-mirror, runtime patches via GitHub Releases.",
+  "policy": {
+    "toolchain_neutral": true,
+    "contains_official_game_audio": false,
+    "verify_sha256": true
+  },
+  "components": [
+    {
+      "id": "kokoro-82m-v1.1-zh",
+      "tier": "L1",
+      "required_phase": 1,
+      "target_rel_dir": "模型/语音模型/Kokoro-82M",
+      "files": [
+        {
+          "name": "kokoro-v1_1-zh.pth",
+          "size_bytes": 327247856,
+          "sha256": "b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b",
+          "mirrors": [
+            "https://modelscope.cn/models/hexgrad/Kokoro-82M-v1.1-zh/resolve/master/kokoro-v1_1-zh.pth",
+            "https://hf-mirror.com/hexgrad/Kokoro-82M-v1.1-zh/resolve/main/kokoro-v1_1-zh.pth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-ocrv6-medium-rec-infer",
+      "tier": "OCR_CPU",
+      "required_phase": 1,
+      "target_rel_dir": "模型/视觉模型/PaddleOCR/文本识别模块/PP-OCRv6_medium_rec/推理模型/PP-OCRv6_medium_rec_infer",
+      "files": [
+        {
+          "name": "inference.pdiparams",
+          "size_bytes": 76465087,
+          "sha256": "",
+          "mirrors": []
+        }
+      ]
+    },
+    {
+      "id": "ocr-gpu-tensorrt-pack",
+      "tier": "OCR_HIGH_PERF",
+      "required_phase": 2,
+      "optional": true,
+      "fallback_mode": "OCR_CPU",
+      "mirrors": [
+        "https://github.com/<owner>/<repo>/releases/download/v0.2.0/ocr-gpu-pack.zip"
+      ]
+    }
+  ]
+}
