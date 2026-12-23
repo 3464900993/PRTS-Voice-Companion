@@ -131,10 +131,3 @@ $env:QT_QPA_PLATFORM="offscreen"; $env:QT_QPA_FONTDIR="C:\Windows\Fonts"
 ```
 
 > 实机截图视觉测试（`test_phase3_vision.py`、`test_subtitle_and_decision.py`、`test_vlm_gender_routing.py`）支持通过环境变量 `PRTS_TEST_MEDIA_ROOT` 指定本地游戏实机截图目录；未配置时自动安全跳过。
-
----
-
-## 开源分发建议
-
-- **Git 源码仓库**：仅提交本仓库干净源码（`.gitignore` 已自动排除 `data/`、`.venv-*`、`models/`、`__pycache__/`）。
-- **便携整合包分发**：请勿直接打包本机 `.venv-*`（含本机绝对路径），亦不建议用 PyInstaller 合并双环境；如需提供免配置整合包，推荐使用 Python Embeddable 便携版封装双环境 + `Kokoro-82M` + `PaddleOCR` 打包为 `.7z` 分卷，并将 `InternVL2.5-1B` 作为可选扩展包提供。
